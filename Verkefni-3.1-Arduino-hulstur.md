@@ -19,3 +19,7 @@ komnir með finasta model af Arduinoinum okkar vorum við tilbunir í að birja 
 link á thinkercad verkefnið sem er hægt að skoða i 3d
 https://www.tinkercad.com/things/4pfWSsyAiyK-daring-amur-robo
 
+### engill á hönnunarteikningu vistuð hér í e. repository til að niðurhala.
+https://github.com/arnarbb/verk-verkefni-3/blob/master/3d%20kassin%20min.stl
+### Ljósmynd af 3D prentaðri lokaafurð.
+![](https://cdn.discordapp.com/attachments/636296743021051916/646767798713974784/IMG_20191120_174400.jpg)
