@@ -7,7 +7,7 @@ við fórum alla leið in í reikjavík í framtiðar stofuna til þess að hann
 2.
 það kom neblilega upp eit skemtilegt vandamál þegar birjað var að hanna utlið og hæfni obxisins. Arduinoinn sem ég og tveir aðrir voru með var ekki alveg eins og var gert ráð fyrir heldur var Arduinoinn í stæra laginu og var ekki til model af honum i thinkercad og þá eingin leið til að miða stærð moxisins við. þá voru góð ráð dýr. Arnór(ein af kennurunum) hjálpaði okkur að búa til nýtt hulstur á "no time" og var í góðu. ef eh var vorum við bara reinsluni ríkari. 
 
-
+![](https://gyazo.com/2f957180b3d3fd50a575999accd78170)
 
 
 
