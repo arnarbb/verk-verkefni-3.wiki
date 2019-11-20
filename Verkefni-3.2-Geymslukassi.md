@@ -1,0 +1,2 @@
+### 1. þetta hulstur á að halda utan um ardinoin og bread bordið og hafa gött á milli svo hægt sé að nota í kassanum
+### 2. það var notað incscape forritið til þess að búa til boxið. það þurfti að ná i extension á github til þess að flýta fyrir. extensonið leifði okkur að stimpla in einfaldlega leingdir og breit kassans og bjó hann svo strax til. 
