@@ -7,3 +7,5 @@
 ![](https://github.com/arnarbb/verk-verkefni-3/blob/master/braking_bad_kassi.svg)
 
 ![](https://github.com/arnarbb/verk-verkefni-3/blob/master/braking%20bad%20no%20background.jpg)
+
+![](https://github.com/arnarbb/verk-verkefni-3/blob/master/lord%20of%20the%20rings.jpg)
