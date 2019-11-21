@@ -3,3 +3,5 @@
 
 ![](https://media.discordapp.net/attachments/636296743021051916/647048794676133898/IMG_20191121_102549.jpg?width=497&height=663)
 ![](https://cdn.discordapp.com/attachments/636296743021051916/647048793446940713/IMG_20191121_102243.jpg)
+
+![](https://github.com/arnarbb/verk-verkefni-3/blob/master/braking_bad_kassi.svg)
