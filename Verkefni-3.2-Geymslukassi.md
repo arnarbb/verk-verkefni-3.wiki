@@ -5,3 +5,5 @@
 ![](https://cdn.discordapp.com/attachments/636296743021051916/647048793446940713/IMG_20191121_102243.jpg)
 
 ![](https://github.com/arnarbb/verk-verkefni-3/blob/master/braking_bad_kassi.svg)
+
+![](https://github.com/arnarbb/verk-verkefni-3/blob/master/braking%20bad%20no%20background.jpg)
