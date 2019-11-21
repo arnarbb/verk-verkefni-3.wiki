@@ -9,3 +9,5 @@
 ![](https://github.com/arnarbb/verk-verkefni-3/blob/master/braking%20bad%20no%20background.jpg)
 
 ![](https://github.com/arnarbb/verk-verkefni-3/blob/master/lord%20of%20the%20rings.jpg)
+
+![](https://cdn.discordapp.com/attachments/636296743021051916/647210365557407746/IMG_20191121_230246.jpg)
